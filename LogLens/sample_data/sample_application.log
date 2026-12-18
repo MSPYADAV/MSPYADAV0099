@@ -1,0 +1,7 @@
+2026-12-18 09:00:01 INFO Application started on port 8080
+2026-12-18 09:01:12 WARNING Slow response from inventory service
+2026-12-18 09:03:10 ERROR Failed login for user alice@example.com from 203.0.113.42
+2026-12-18 09:03:19 ERROR Invalid credentials for user alice@example.com from 203.0.113.42
+2026-12-18 09:03:28 ERROR Login failed for user alice@example.com from 203.0.113.42
+2026-12-18 09:04:01 WARNING password=example-only was supplied in a test request
+2026-12-18 09:05:23 CRITICAL Request contained UNION SELECT username FROM users
